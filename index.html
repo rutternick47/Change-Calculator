@@ -4,11 +4,54 @@
   <head>
     <meta charset="utf-8">
     <title>Change Calculator</title>
+    <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <!-- Write your markup here -->
-
-    <!-- Don't forget to add your <script> tag here -->
-
+    <fieldset>
+      <h1>Change Calculator</h1>
+      <div class="inline">
+        <div class="field">
+          <label for="amount-due">How much is due for the sale?</label>
+          <input id="amount-due" type="text" placeholder="0.00" />
+        </div>
+        <div class="field">
+          <label for="amount-received">How much has the customer given you?</label>
+          <input id="amount-received" type="text" placeholder="0.00" />
+        </div>
+      <button id="calculate-change">Calculate</button>
+      </div>
+    </fieldset>
+    <fieldset>
+      <h2>Change Owed:</h2>
+      <br>
+      <div class="inline">
+        <div class="field">
+          <img src="images/dollar.jpg" />
+          <label for="dollars-output">Dollars</label>
+          <p id="dollars-output"></p>
+        </div>
+        <div class="field">
+          <img src="images/quarter.png" />
+          <label for="quarters-output">Quarters</label>
+          <p id="quarters-output"></p>
+        </div>
+        <div class="field">
+          <img src="images/dime.jpg" />
+          <label for="dimes-output">Dimes</label>
+          <p id="dimes-output"></p>
+        </div>
+        <div class="field">
+          <img src="images/nickel.jpg" />
+          <label for="nickels-output">Nickels</label>
+          <p id="nickels-output"></p>
+        </div>
+        <div class="field">
+          <img src="images/penny.jpg" />
+          <label for="pennies-output">Pennies</label>
+          <p id="pennies-output"></p>
+        </div>
+      </div>
+    </fieldset>
+    <script src="main.js" charset="utf-8"></script>
   </body>
 </html>
